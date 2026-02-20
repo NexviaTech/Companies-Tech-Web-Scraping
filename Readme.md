@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Nexviatech_logo.jpeg" alt="Nexviatech" width="320"/>
+  <img src="https://drive.google.com/uc?export=view&id=10D5qKSJfCnR6aaFYMebMDg3uTJpxnNxA" alt="Nexviatech" width="320"/>
 </p>
 
 <h1 align="center">🔍 Automated Technology Stack Identifier</h1>
@@ -97,7 +97,7 @@ Every project starts with a client problem. We build the solution.
 If you're spending time on tasks that should be automated, let's talk.
 
 <p align="center">
-  <img src="Nexviatech_logo.jpeg" alt="Nexviatech" width="200"/>
+  <img src="https://drive.google.com/uc?export=view&id=10D5qKSJfCnR6aaFYMebMDg3uTJpxnNxA" alt="Nexviatech" width="200"/>
 </p>
 
 <p align="center">
